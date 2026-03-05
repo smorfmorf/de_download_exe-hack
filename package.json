@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "eazyminer": "^0.2.9"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.10"
+  },
+  "name": "del",
+  "module": "index.js",
+  "type": "module",
+  "private": true,
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
